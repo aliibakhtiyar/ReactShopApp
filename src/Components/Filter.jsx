@@ -1,5 +1,5 @@
 import React from "react";
-import { initialProducts } from "../Data/product";
+import { initialProducts } from "../Data/Product";
 
 const availableCategories = [
   "All",

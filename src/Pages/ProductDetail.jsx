@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { useNavigate,useParams } from 'react-router-dom'
-import { initialProducts } from '../Data/product'
+import { initialProducts } from '../Data/Product'
 import { useCart } from '../Context/CartContext';
 
 const ProductDetail = () => {
