@@ -1,6 +1,6 @@
 import { createContext } from "react";
 import { ToastContainer, toast,Bounce } from 'react-toastify';
-import { initialProducts } from "../data/product";
+import { initialProducts } from "../Data/product";
 import { useState, useContext, useMemo } from "react";
 
 const CartContext = createContext();
